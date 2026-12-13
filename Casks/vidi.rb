@@ -1,6 +1,6 @@
 cask "vidi" do
-  version "1.12.1,417"
-  sha256 "cf7a352a856a3f5ed48350c9688893b109b2bc9b373d7ba6f283cfe03ec0e4ec"
+  version "1.12.1,445"
+  sha256 "13a02972807b34d4ab58c9d20d3c206451e159b56562d384df1c91770ced23df"
 
   url "https://pub-27d78e2130484b6d8cd7b966751bb826.r2.dev/releases/v#{version.csv.first}-build.#{version.csv.second}/Vidi-#{version.csv.first}-arm64.dmg"
   name "Vidi"
